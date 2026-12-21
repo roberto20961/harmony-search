@@ -1,0 +1,6 @@
+build/
+benchmark/
+input_data
+results_*/
+__pycache__/
+.venv/
